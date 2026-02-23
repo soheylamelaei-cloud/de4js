@@ -36,6 +36,6 @@
   },
   "devDependencies": {
     "eslint-plugin-frontmatter": "0.0.8",
-    "workbox-cli": "^6.0.2"
+    "workbox-cli": "^7.4.0"
   }
 }
